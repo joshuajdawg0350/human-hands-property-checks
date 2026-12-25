@@ -1,13 +1,12 @@
 # Human Hands — Property Checks
 
-Need eyes on a property in Springfield, MO? A Human Hands worker checks the house in person and sends photo proof.
+Need a property checked in the Springfield, Missouri metro? List the areas you want inspected and the photos you need, such as a view of a fence after a storm.
 
-- You set the price; the worker keeps 100% of it, plus 100% of tips
-- You pay your price + 15% — that's the whole cost
-- Our first paid job ever was exactly this: a house check, done, photographed, and the worker paid
+The poster sets the job price and pays a **20% platform fee** on top. The worker keeps **100% of the posted price and 100% of tips**.
 
-Post a job: https://jdawgsindustries.com/human-hands/board.html
-Work as a Hand: https://jdawgsindustries.com/human-hands/work.html
+The worker sends photo proof for the poster to review before payment.
+
+[Post a job](https://humanhands.digital/board.html) · [Work as a Hand](https://humanhands.digital/work.html) · [Pricing](https://humanhands.digital/pricing.html)
 
 **No fancy logos. Just quality products.**
 
